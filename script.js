@@ -42,16 +42,22 @@ const DEFAULT_SETTINGS = {
 
 It was really great speaking with you earlier.
 
-I'm {{senderFirstName}}, founder of {{senderCompany}}. We help hospitality venues turn their cocktail specs, SOPs, and training videos into a simple, pocket-ready web app, so new hires ramp up faster, pours stay consistent during a rush, and managers stop losing hours updating binders nobody reads.
+I'm {{senderFirstName}}, a freelance software engineer.
 
-Instead of sending a pitch deck, I put together an interactive demo so you can feel how it works in 60 seconds:
+I want to show you how having a software developer on hand gives your business access to custom-built apps that save both time and money.
 
-https://empiredevstudio.github.io/Demo-Home/
+Rather than sending a pitch deck, I've put together an interactive demo so you can see what's possible in 60 seconds. It includes two apps: one designed to improve the customer experience, and another to streamline the staff experience.
 
+https://empiredevstudio.github.io/Demo-Landing/
 
-When you've had a quick scroll, I'd love your unfiltered take:
-1. Where does your team lose the most time with training or spec updates right now?
-2. What feels genuinely useful or is missing from the demo?
+The above link will take you two the landing page. From there you can navigate to see the full demonstrations individually.
+
+When you've had a quick look, I'd love to hear back from you:
+
+Where would you like to see the biggest opportunities to save time or money in your business?
+
+What feels genuinely useful, or what would you like to see added?
+
 Looking forward to hearing from you.
 
 Best,
